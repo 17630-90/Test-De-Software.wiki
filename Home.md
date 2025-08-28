@@ -9,27 +9,31 @@ Aqui você encontrará um manual explicativo que servirá como referência para 
 
 ## Manual Explicativo
 
-(Use este espaço para escrever o manual de forma detalhada, com seções, exemplos e instruções.  
-Você pode adicionar listas, imagens, links e blocos de código.)
+( 
+
+1. ** nome do tópico aqui**
+   
+
+2. **nome do tópico aqui**
+  
+
+3. **nome do tópico aqui**
+   
+
+
+
+
+
+
+
+
+)
 
 ---
 
 ### Exemplo de Estrutura do Manual
 
-1. **Conceitos Básicos**
-   - O que é teste de software
-   - Tipos de teste
-   - Importância dos testes
 
-2. **Ferramentas Comuns**
-   - JUnit
-   - Selenium
-   - Postman
-
-3. **Boas Práticas**
-   - Planejamento de testes
-   - Automação
-   - Relatórios
 
 ---
 
